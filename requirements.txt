@@ -3,6 +3,6 @@ pandas
 scipy
 statsmodels
 plotly
-streamlit
+streamlit<1.66  # 1.66+ AppTest returns an empty element tree on reruns under st.navigation; lift once fixed
 pytest
 ruff
